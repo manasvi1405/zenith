@@ -1,0 +1,15 @@
+/* // src/components/OpenButton.css */
+.open-button {
+  background-color: #008c8c;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.open-button:hover {
+  background-color: #006969;
+}

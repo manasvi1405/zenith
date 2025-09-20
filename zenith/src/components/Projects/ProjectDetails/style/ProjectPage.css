@@ -1,0 +1,9 @@
+/* // src/pages/ProjectPage.css */
+.project-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-content {
+  padding: 16px;
+}

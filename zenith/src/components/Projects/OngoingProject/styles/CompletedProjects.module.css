@@ -1,0 +1,79 @@
+.container {
+    padding: 2rem;
+    min-height: 100vh;
+    background-color: #f5f5f5;
+  }
+  
+  .header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+    position: relative;
+  }
+  
+  .backButton {
+    background-color: transparent;
+    color: #008080;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    position: absolute;
+    left: 0;
+  }
+  
+  .backButton:hover {
+    background-color: rgba(0, 128, 128, 0.1);
+  }
+  
+  .title {
+    color: #008080;
+    font-size: 2rem;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .projectsList {
+    max-height: 75vh;
+    overflow-y: auto;
+    padding-right: 1rem;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    padding: 1rem;
+  }
+  
+  /* Custom scrollbar */
+  .projectsList::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .projectsList::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+  
+  .projectsList::-webkit-scrollbar-thumb {
+    background: #008080;
+    border-radius: 10px;
+  }
+  
+  .projectsList::-webkit-scrollbar-thumb:hover {
+    background: #006666;
+  }
+  
+  @media (max-width: 768px) {
+    .container {
+      padding: 1rem;
+    }
+    
+    .title {
+      font-size: 1.5rem;
+      margin-left: 3rem;
+    }
+    
+    .projectsList {
+      max-height: 80vh;
+    }
+  }

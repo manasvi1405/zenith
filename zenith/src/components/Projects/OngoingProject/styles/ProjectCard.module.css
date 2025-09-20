@@ -1,0 +1,80 @@
+.card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    width: 650px;
+}
+
+.card.hovered {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 650px; /* Increased width */
+}
+
+.cardContent {
+    display: flex;
+    flex-direction: column;
+}
+
+.mainInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.projectName {
+    font-size: 1.25rem;
+    color: #008080;
+    margin: 0 0 0.5rem 0;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.projectDate, .projectOwner {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0;
+}
+
+.expandedInfo {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #eee;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.description {
+    flex: 1;
+    font-size: 0.9rem;
+    color: #444;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.collabButton {
+    background-color: #008080;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.collabButton:hover {
+    background-color: #006666;
+}

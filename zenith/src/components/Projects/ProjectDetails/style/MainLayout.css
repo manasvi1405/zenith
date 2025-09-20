@@ -1,0 +1,41 @@
+/* // src/layouts/MainLayout.css */
+.main-layout {
+    display: flex;
+    flex-direction: column;
+    /* min-height: calc(100vh - 50px); */
+    background-color: #f9f9f9;
+    justify-content: space-around
+  }
+  
+  @media (min-width: 768px) {
+    .main-layout {
+      flex-direction: row;
+    }
+  }
+  
+  .left-section {
+    background-color: white;
+    padding: 16px;
+  }
+  
+  .middle-section {
+    background-color: white;
+    padding: 16px;
+    border-left: 1px solid #eee;
+    border-right: 1px solid #eee;
+  }
+  
+  .right-section {
+    background-color: white;
+    padding: 16px;
+  }
+  
+  @media (min-width: 768px) {
+    .left-section {
+      width: 16.666%;
+        }
+    
+    .right-section {
+      width: 16.666%;
+    }
+  }
